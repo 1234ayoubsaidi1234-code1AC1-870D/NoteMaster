@@ -1,0 +1,51 @@
+{
+  "stagiaires": [
+    {
+      "cef": "1234567899",
+      "nom": "SAISI",
+      "prenom": "Ayoub",
+      "notes": [
+        19.0,
+        15.0,
+        17.0
+      ]
+    },
+    {
+      "cef": "1234567898",
+      "nom": "YAZID",
+      "prenom": "Sajid",
+      "notes": [
+        20.0,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "cef": "1122334455",
+      "nom": "SADIK",
+      "prenom": "Doha",
+      "notes": [
+        20.0,
+        20.0,
+        20.0
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "code": "M101",
+      "intitule": "python",
+      "coef": 4
+    },
+    {
+      "code": "M102",
+      "intitule": "web statique",
+      "coef": 4
+    },
+    {
+      "code": "M103",
+      "intitule": "english",
+      "coef": 3
+    }
+  ]
+}
